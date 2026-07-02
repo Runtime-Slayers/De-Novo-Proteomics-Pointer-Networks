@@ -1,0 +1,15 @@
+{
+  "id": "saranboddu/de-novo-proteomics-pointer-v2",
+  "title": "De Novo Proteomics Pointer v2",
+  "code_file": "kaggle_notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_internet": "true",
+  "dataset_sources": [
+    "kirillpe/proteomics-retention-time-prediction"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
