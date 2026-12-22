@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "De-Novo-Proteomics-Pointer-Networks"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/De-Novo-Proteomics-Pointer-Networks)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/De-Novo-Proteomics-Pointer-Networks"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "LicenseRef-Proprietary"

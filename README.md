@@ -1,5 +1,12 @@
 # De-novo Proteomics: Pointer-Network Peptide Sequencing
 
+<!-- STANDARDS_BADGES_START -->
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Runtime-Slayers/De-Novo-Proteomics-Pointer-Networks/badge)](https://scorecard.dev/viewer/?uri=github.com/Runtime-Slayers/De-Novo-Proteomics-Pointer-Networks)
+[![REUSE status](https://api.reuse.software/badge/github.com/Runtime-Slayers/De-Novo-Proteomics-Pointer-Networks)](https://api.reuse.software/info/github.com/Runtime-Slayers/De-Novo-Proteomics-Pointer-Networks)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Runtime-Slayers/De-Novo-Proteomics-Pointer-Networks/blob/main/kaggle_notebook.ipynb)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Runtime-Slayers/De-Novo-Proteomics-Pointer-Networks/HEAD)
+<!-- STANDARDS_BADGES_END -->
+
 > **Project P33** | Runtime-Slayers Research Group | July 2026
 
 ## Contents
